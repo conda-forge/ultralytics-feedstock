@@ -1,5 +1,5 @@
 {% set name = "ultralytics" %}
-{% set version = "8.4.270" %}
+{% set version = "8.4.271" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ultralytics-{{ version }}.tar.gz
-  sha256: 88929cbe35ae068d4d36a548ecc52700be980c32578ee765ca680610a4e99d15
+  sha256: 434bbd16f581ade29f4731e82b8857364b37f1370f6c59fc1981544672bd1b4a
 
 build:
   entry_points:
